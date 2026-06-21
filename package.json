@@ -1,0 +1,27 @@
+{
+  "name": "nogotech",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "turbo dev:watch",
+    "build": "turbo build",
+    "clean": "turbo clean:build"
+  },
+  "workspaces": [
+    "snippet-forge",
+    "snippet-forge/apps/*",
+    "snippet-forge/packages/*",
+    "ui-kit/apps/*",
+    "ui-kit/packages/*"
+  ],
+  "packageManager": "^npm@10.9.3",
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "msw": {
+    "workerDirectory": [
+      "public"
+    ]
+  }
+}

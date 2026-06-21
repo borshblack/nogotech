@@ -1,0 +1,16 @@
+{
+  "tasks": {
+    "@nogotech/ui-ds#dev:watch": { "cache": false },
+    "@nogotech-sf/sdk#dev:watch": { "cache": false },
+    "host#dev:watch": {
+      "cache": false,
+      "dependsOn": ["@nogotech/ui-ds#dev:watch"]
+    },
+    "snippets#dev:watch": {
+      "cache": false,
+      "dependsOn": ["@nogotech/ui-ds#dev:watch"]
+    },
+    "snippets#clean:build": { "cache": false },
+    "host#clean:build": { "cache": false }
+  }
+}
